@@ -1,9 +1,9 @@
 # Codeforces Solutions
 
-My solutions to [Codeforces](https://codeforces.com/profile/) problems.
+My solutions to [Codeforces](https://codeforces.com/profile/SubZero781) problems.
 
-**Language:** C++ / Python (PyPy 3)
-**Goal:** 1000 → 2000 rating
+**Language:** Python (PyPy 3)
+**Goal:** 1500 rating
 
 ## Structure
 
@@ -26,7 +26,7 @@ https://codeforces.com/problemset/problem/1950/A
 
 | Rating | Solved |
 |--------|--------|
-| 800    | 0      |
+| 800    | 1      |
 | 900    | 0      |
 | 1000   | 0      |
 | 1100   | 0      |
